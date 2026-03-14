@@ -1,10 +1,10 @@
 # **Performance Testing**
 
-## **Introduction**  
+>## **Introduction**  
 
 Performance testing is the practice of evaluating how a software system behaves under specific workloads, ***measuring its speed, stability, scalability, and resource consumption*** to ensure it meets quality standards before reaching users.
 
-### Why does it exist?
+#### Why does it exist?
 Performance testing exists because unexpected failure is expensive and embarrassing. It solves these critical problems:
 - User Retention: 53% of mobile users abandon sites that take >3 seconds to load
 - Revenue Loss: Amazon found every 100ms of latency costs them 1% in sales
