@@ -66,3 +66,55 @@ Planning → Scripting → Execution → Analysis → Optimization
 - ❌ "Test in production" → Risky: Do it in staging first (production testing exists but requires caution)
 - ❌ "More servers = better performance" → Wrong: Bad code will waste infinite resources
 - ❌ "One test is enough" → Wrong: Performance changes with every code update
+
+
+
+>## Core Concepts 
+
+<details>
+
+<summary><h3>A) Types of Performance Testing </h3></summary>
+
+1. **Load Testing 📊**
+  - What: Validates behavior under expected user volume
+  - Example: Testing if your e-commerce site handles 5,000 concurrent Black Friday shoppers
+  - When: Before major releases, capacity planning
+2. **Stress Testing 💥**
+  - What: Pushes system beyond normal capacity until it breaks
+  - Example: Keep adding users until the database crashes (finds breaking point)
+  - When: Understanding failure modes, disaster planning
+3. **Spike Testing ⚡**
+  - What: Sudden, dramatic load increases
+  - Example: 100 users → 10,000 users in 10 seconds (like a viral tweet linking to your site)
+  - When: Testing auto-scaling, circuit breakers
+4. **Endurance/Soak Testing ⏱️**
+  - What: Sustained load over long periods (hours/days)
+  - Example: 1,000 users continuously using your app for 72 hours
+  - When: Finding memory leaks, database connection pool issues
+5. **Scalability Testing 📈**
+  - What: How performance changes as workload increases
+  - Example: Does doubling servers double throughput? (Should approach linear)
+  - When: Cloud migration, architecture decisions
+6. **Volume Testing 💾**
+  - What: Testing with large data volumes
+  - Example: 10 million database records vs. 100 million
+  - When: Big data applications, reporting systems
+
+### B) Key Metrics (What to Measure)
+
+METRIC | DEFINITION | GOOD TARGET | EXAMPLE |
+-----|-----|-----|-----|
+Response Time | Time from request to complete response | <1s (web), <100ms (API) | Page load takes 2.3s |
+Throughput| Requests handled per time unit | Depends on app (e.g., 1000 req/s) | 850 orders/minute |
+Error Rate | % of failed requests  | <1% | 5% of logins fail |
+Concurrent Users | Simultaneous active users | Business requirement | 500 users shopping |
+CPU Utilization | Server processor usage | <70% sustained | Spiking to 95% |
+Memory Usage | RAM consumption | Stable, no leaks | Growing from 2GB→8GB |
+Network Bandwidth | Data transfer rate | Within capacity | 100 Mbps of 1 Gbps |
+Database Connections | Active DB sessions | Below pool limit | 45 of 50 used |
+
+</details>
+
+
+
+
