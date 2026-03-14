@@ -71,9 +71,7 @@ Planning → Scripting → Execution → Analysis → Optimization
 
 >## Core Concepts 
 
-<details>
-
-<summary><h3>A) Types of Performance Testing </h3></summary>
+### A) Types of Performance Testing
 
 1. **Load Testing 📊**
   - What: Validates behavior under expected user volume
@@ -113,7 +111,7 @@ Memory Usage | RAM consumption | Stable, no leaks | Growing from 2GB→8GB |
 Network Bandwidth | Data transfer rate | Within capacity | 100 Mbps of 1 Gbps |
 Database Connections | Active DB sessions | Below pool limit | 45 of 50 used |
 
-</details>
+
 
 
 
